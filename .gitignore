@@ -1,0 +1,11 @@
+# Nunca enviar segredos ao GitHub
+.env
+.env.*
+!.env.example
+node_modules/
+.vercel/
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+prints-teste/
