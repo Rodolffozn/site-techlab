@@ -65,3 +65,6 @@ npm run dev     # servidor local em http://localhost:3000 (modo demonstração)
 - Anexos em bucket privado, 5 MB, JPG/PNG/WEBP/PDF, links de 5 minutos.
 - IA recebe só dados mínimos e nunca conclui sozinha: o técnico aceita ou rejeita.
 - Cabeçalhos de segurança (CSP, X-Frame-Options etc.) em `vercel.json`.
+
+
+Teste de Preview apos reconectar a Vercel (02/12/2026).
