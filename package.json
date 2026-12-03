@@ -1,0 +1,12 @@
+{
+  "name": "techlab-ia",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TECHLAB IA: oficina digital de montagem e manutenção de computadores",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test \"testes/*.test.js\"",
+    "dev": "node ferramentas/servidor-local.mjs"
+  }
+}

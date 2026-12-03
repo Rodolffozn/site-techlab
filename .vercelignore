@@ -1,0 +1,7 @@
+# Não publicar no site (ficam só no GitHub)
+supabase
+testes
+docs
+ferramentas/servidor-local.mjs
+README.md
+.env.example
