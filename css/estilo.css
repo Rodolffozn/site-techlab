@@ -191,3 +191,4 @@ td a { font-weight: 700; }
 }
 a.cartao.numero { text-decoration: none; color: inherit; }
 a.cartao.numero:hover { border-color: var(--roxo); }
+.grade > .cartao + .cartao { margin-top: 0; }
